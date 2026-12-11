@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+
+####46f5a7bf3063d32bb3915e241f9f81273da91ecf3a55bc4ed03ec79c841ca75d
+####d8f6909ea9d953493a1d17fd41f3c52fad47645a189039dbeb16789f8f502d67
+####939a2e5b252549a21beeb0a6b894ed46e17f85f82a28ae0ec2a5a7f75ff7a462
